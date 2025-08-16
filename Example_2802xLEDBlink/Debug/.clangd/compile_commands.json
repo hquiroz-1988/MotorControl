@@ -1,0 +1,47 @@
+[
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Example_2802xLEDBlink.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/source/F2802x_GlobalVariableDefs.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_codestartbranch.asm"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_cputimers.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_defaultisr.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_piectrl.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_pievect.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL -xc",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_sysctrl.c"
+   },
+   {
+      "directory" : "C:/Users/huqui/workspace_ccstheia/Example_2802xLEDBlink/Debug",
+      "command"   : "clang++ -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/headers/include\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x\" -I\"C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/include\" -I\"C:/ti/C2000Ware_5_05_00_00/libraries/math/IQmath/c28/include\" -D_DEBUG -DLARGE_MODEL",
+      "file"      : "C:/ti/C2000Ware_5_05_00_00/device_support/f2802x/common/source/f2802x_usdelay.asm"
+   }
+]
